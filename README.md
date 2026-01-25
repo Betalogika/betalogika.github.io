@@ -72,9 +72,60 @@ Platform mentoring yang disediakan buat kamu untuk dapat bertemu dengan mentor m
 
 ```
 Waktu: Agustus 2022
-Status: On Going
+Status: Stopped
 ```
 
 | Link |
 | ------ |
 | [Prototype](https://betalogika.github.io/halokak) |
+
+---
+
+## IdeBizniz
+
+**Platform Validasi Ide Bisnismu**
+
+Platform validasi ide bisnis yang disediakan buat kamu untuk dapat memvalidasi ide bisnis yang kamu inginkan dengan lebih mudah.
+
+```
+Waktu: Januari 2025
+Status: Continue
+```
+
+| Link |
+| ------ |
+| [To the App](https://idebizniz.com) |
+
+---
+
+## KampusNexa
+
+**Platform Sistem Akademik untuk Pendidikan Tingkat Tinggi**
+
+Platform sistem informasi akademik kampus.
+
+```
+Waktu: Oktober 2025
+Status: Stopped
+```
+
+| Link |
+| ------ |
+| [Prototype](https://kampusnexa.netlify.app) |
+
+---
+
+## Dokutah
+
+**The Only AI Services Doctor Need**
+
+AI Services yang disediakan buat tenaga kesehatan khususnya dokter.
+
+```
+Waktu: Januari 2026
+Status: On Going
+```
+
+| Link |
+| ------ |
+| Coming Soon |
