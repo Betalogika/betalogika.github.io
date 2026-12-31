@@ -9,6 +9,42 @@ Etalase dan dokumentasi untuk proyek betalogika.
 | Continue | Rilis dan pengembangan masih berjalan |
 | Completed | Rilis dan pengembangan dihentikan |
 
+Halaman web: https://betalogika.github.io
+
+## Mengubah halaman web
+
+Semua halaman adalah HTML biasa, tanpa proses build. Perubahan di branch `main` langsung tayang.
+
+| Isi | File |
+| ------ | ------ |
+| Game, aplikasi, dan ringkasan founder | `index.html` |
+| Portofolio founder | `portofolio/index.html` |
+| CV founder | `cv/index.html` |
+| Daftar kebijakan privasi | `privacy-policy/index.html` |
+| Halaman support dan tautan sawer | `support/index.html` |
+| Tampilan | `assets/site.css` |
+
+Menambah kebijakan privasi:
+
+1. Salin folder `privacy-policy/aina-dream-runner`, beri nama sesuai produknya, lalu ubah isi `index.html` di dalamnya.
+2. Tambahkan tautannya di `privacy-policy/index.html` dan di bagian produk itu di `index.html`.
+
+Jangan ganti nama folder kebijakan yang sudah ada, karena alamatnya bisa dipakai di Google Play.
+
+Setelah mengubah CV, buka halamannya di Chrome, cetak ke PDF, lalu ganti `cv/Suryo_Satrio_CV.pdf`.
+
+---
+
+## Aina: Dream Runner
+
+Game lari di dunia mimpi sambil belajar berhitung, suku kata, dan huruf hijaiyah. [Kebijakan privasi](https://betalogika.github.io/privacy-policy/aina-dream-runner/)
+
+---
+
+## The Circuit: Distrik X
+
+Game puzzle sirkuit dan cerita tentang listrik satu distrik. [Kebijakan privasi](https://betalogika.github.io/privacy-policy/the-circuit-distrik-x/)
+
 ---
 
 ## Capshion
