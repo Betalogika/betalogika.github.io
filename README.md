@@ -124,8 +124,8 @@ Status: Stopped
 Platform validasi ide bisnis yang disediakan buat kamu untuk dapat memvalidasi ide bisnis yang kamu inginkan dengan lebih mudah.
 
 ```
-Waktu: Januari 2025
-Status: Continue
+Waktu: Januari 2025 - Desember 2026
+Status: Completed
 ```
 
 | Link |
@@ -158,10 +158,6 @@ Status: Stopped
 AI Services yang disediakan buat tenaga kesehatan khususnya dokter.
 
 ```
-Waktu: Januari 2026
-Status: On Going
+Waktu: Januari 2026 - April 2026
+Status: Stopped
 ```
-
-| Link |
-| ------ |
-| Coming Soon |
