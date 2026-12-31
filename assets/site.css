@@ -1,0 +1,87 @@
+@font-face{font-family:"Zilla Slab";font-weight:400;font-display:swap;src:url(fonts/zilla-slab-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Zilla Slab";font-weight:600;font-display:swap;src:url(fonts/zilla-slab-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Zilla Slab";font-weight:700;font-display:swap;src:url(fonts/zilla-slab-latin-700-normal.woff2) format("woff2")}
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:light;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#000;font:400 18px/1.5 "Zilla Slab",Rockwell,Georgia,serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:24px}
+p,ul{margin:12px 0 0;max-width:62ch}ul{padding-left:1.1em}li{margin:4px 0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.wrap{max-width:1272px;margin:auto;padding-inline:max(16px,3vw)}
+.band{padding-block:clamp(40px,6vw,80px)}
+.dark{background:#000;color:#fff}
+
+/* Navigasi */
+.nav{display:flex;align-items:center;gap:4px clamp(14px,2.4vw,32px);padding-block:10px}
+.nav a{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;text-decoration:none}
+.nav a:hover,.nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.nav .home{margin-right:auto;font-size:22px;font-weight:700;text-decoration:none}
+.nav img{width:44px;height:44px}
+
+/* Tombol */
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn,button{display:inline-flex;align-items:center;min-height:46px;padding:4px 18px;border:2px solid currentColor;background:none;color:inherit;font:600 18px/1.2 "Zilla Slab",Rockwell,Georgia,serif;text-decoration:none;cursor:pointer}
+.solid{background:var(--b,#000);color:var(--t,#fff);border-color:var(--b,#000)}
+.btn:hover,button:hover{text-decoration:underline}
+
+/* Tepi zigzag, dari logo */
+.zig{height:20px;background:conic-gradient(from 135deg at 50% 0,var(--c) 90deg,transparent 0) 50% 0/40px 20px repeat-x;margin-bottom:-1px}
+
+/* Beranda */
+#intro{display:block;width:100%;height:min(46vh,48vw,460px)}
+.lead{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:12px 48px;padding-block:12px 48px}
+.lead p{margin:0;font-size:20px}
+.game{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:stretch}
+.game picture{display:block;position:relative}.game .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
+.game .txt{padding:clamp(28px,4vw,64px) max(20px,4vw)}
+.game:nth-of-type(even){grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.game:nth-of-type(even) picture{order:2}
+.game .shot{margin-top:24px;width:min(100%,360px);image-rendering:pixelated}
+.state{font-weight:600}
+.aina{background:#33296b;color:#fff6e3;--b:#ffd34d;--t:#241a3a}
+.circuit{background:#2e1a3f;color:#fff3d9;--b:#ffd257;--t:#2e1a3f}
+.app{display:grid;grid-template-columns:240px minmax(0,1fr) 230px;gap:20px 36px;border-top:2px solid;padding-block:26px;align-items:start}
+.app:last-child{border-bottom:2px solid}
+.app p{margin-top:8px}.app .meta p{margin:0 0 4px}.app .meta a{display:inline-block;padding-block:8px;font-weight:600}
+.pic{aspect-ratio:3/2;width:100%;object-fit:cover}
+.word{display:grid;place-items:center;background:#000;color:#fff;font-weight:700;font-size:28px;line-height:1;text-align:center;padding:12px}
+.apps{margin-top:32px}
+
+/* Portofolio */
+.top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:36px 56px;align-items:center}
+.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.filter{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.filter button[aria-pressed=true]{background:#000;color:#fff;border-color:#000}
+.co{border-top:2px solid;padding-block:20px 48px}
+.co header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 24px;margin-bottom:20px}
+.co header p{margin:0}
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:36px 28px}
+.works h3{margin-top:14px}.works p{margin-top:6px}.works .tech{font-weight:600}
+[hidden]{display:none!important}
+
+/* CV */
+.cv{max-width:1000px}.contact{max-width:none}
+.cv>section{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 36px;border-top:2px solid;padding-block:22px;margin-top:22px}
+.cv>section+section{margin-top:0}
+.cv h2{font-size:23px}.cv h3{font-size:21px}
+.cv section div>:first-child{margin-top:0}.cv ul{max-width:none}
+.job+.job{margin-top:28px}.role{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px;max-width:none;font-weight:600}
+.role+ul{margin-top:4px}
+
+/* Daftar kebijakan privasi */
+.pol{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;border-top:2px solid;padding-block:22px}
+.pol:last-of-type{border-bottom:2px solid}.pol p{margin-top:4px}
+.policies{margin-top:36px}
+
+.foot{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;padding-block:28px}
+.foot a{padding-block:8px}.foot span{margin-right:auto}
+
+@media(max-width:860px){.game,.game:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.game picture{order:0!important;aspect-ratio:16/10}.app{grid-template-columns:180px minmax(0,1fr)}.app .meta{grid-column:2}}
+@media(max-width:600px){body{font-size:17px}.nav{gap:14px}.nav .home span{display:none}.app{grid-template-columns:minmax(0,1fr)}.app .meta{grid-column:1}.app .pic{max-width:300px}.cv>section{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{@page{size:A4;margin:14mm 15mm}
+ .nav,.foot,.acts,.zig{display:none}body{font-size:10.5pt;line-height:1.35}.wrap{padding:0}.band{padding:0}
+ h1{font-size:24pt}.cv h2{font-size:12.5pt}.cv h3{font-size:12pt}.cv>section{grid-template-columns:32mm minmax(0,1fr);gap:0 6mm;border-top-width:1px;padding-block:9px;margin-top:10px}
+ p{margin-top:5px}ul{margin-top:4px}li{margin:1px 0;break-inside:avoid}.role,h3{break-after:avoid}.job+.job{margin-top:12px}}
