@@ -130,7 +130,7 @@ Status: Completed
 
 | Link |
 | ------ |
-| [To the App](https://idebizniz.com) |
+| [To the App](https://idebizniz.vercel.app/) |
 
 ---
 
