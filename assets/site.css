@@ -79,7 +79,7 @@ a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offs
 .foot a{padding-block:8px}.foot span{margin-right:auto}
 
 @media(max-width:860px){.game,.game:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.game picture{order:0!important;aspect-ratio:16/10}.app{grid-template-columns:180px minmax(0,1fr)}.app .meta{grid-column:2}}
-@media(max-width:600px){body{font-size:17px}.nav{gap:14px}.nav .home span{display:none}.app{grid-template-columns:minmax(0,1fr)}.app .meta{grid-column:1}.app .pic{max-width:300px}.cv>section{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){body{font-size:17px}.nav{gap:clamp(6px,2.4vw,14px);font-size:clamp(15px,4.1vw,16px)}.nav .home span{display:none}.app{grid-template-columns:minmax(0,1fr)}.app .meta{grid-column:1}.app .pic{max-width:300px}.cv>section{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{@page{size:A4;margin:14mm 15mm}
  .nav,.foot,.acts,.zig{display:none}body{font-size:10.5pt;line-height:1.35}.wrap{padding:0}.band{padding:0}

@@ -21,6 +21,7 @@ Semua halaman adalah HTML biasa, tanpa proses build. Perubahan di branch `main` 
 | Portofolio founder | `portofolio/index.html` |
 | CV founder | `cv/index.html` |
 | Daftar kebijakan privasi | `privacy-policy/index.html` |
+| Halaman support dan tautan sawer | `support/index.html` |
 | Tampilan | `assets/site.css` |
 
 Menambah kebijakan privasi:
