@@ -1,96 +1,104 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Betalogika</title>
-<meta name="description" content="Kumpulan game dan aplikasi mandiri Betalogika, portofolio dan CV founder, serta kebijakan privasi setiap produk.">
+<title data-id="Betalogika">Betalogika</title>
+<meta name="description" content="Betalogika’s games and apps, the founder’s portfolio and CV, and the privacy policy for each product.">
 <meta property="og:title" content="Betalogika">
-<meta property="og:description" content="Kumpulan game dan aplikasi mandiri Betalogika, portofolio dan CV founder, serta kebijakan privasi setiap produk.">
+<meta property="og:description" content="Betalogika’s games and apps, the founder’s portfolio and CV, and the privacy policy for each product.">
 <meta property="og:image" content="https://betalogika.github.io/assets/og.png">
 <meta property="og:url" content="https://betalogika.github.io/">
 <link rel="canonical" href="https://betalogika.github.io/">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
+<script>
+// Bahasa: ?lang=id di alamat, lalu pilihan terakhir, lalu Inggris
+{
+  let l = new URLSearchParams(location.search).get('lang');
+  try { l = l || localStorage.getItem('lang') } catch {}
+  if (l === 'id') document.documentElement.lang = 'id';
+}
+</script>
 </head>
 <body>
-<nav class="nav wrap" aria-label="Utama"><a class="home" href="/"><img src="/assets/logo.svg" alt="Betalogika" width="44" height="44"><span aria-hidden="true">Betalogika</span></a><a href="/#project">Project</a><a href="/portofolio/">Portofolio</a><a href="/cv/">CV</a><a href="/privacy-policy/">Privasi</a><a href="/support/">Support</a></nav>
+<header class="nav wrap"><a class="home" href="/"><img src="/assets/logo.svg" alt="Betalogika" width="44" height="44"><span aria-hidden="true">Betalogika</span></a><nav class="links" aria-label="Main"><a href="/#project"><span lang="en">Projects</span><span lang="id">Project</span></a><a href="/portofolio/"><span lang="en">Portfolio</span><span lang="id">Portofolio</span></a><a href="/cv/">CV</a><a href="/privacy-policy/"><span lang="en">Privacy</span><span lang="id">Privasi</span></a><a href="/support/">Support</a></nav><div class="lang" role="group" aria-label="Language / Bahasa"><button data-lang="en" aria-pressed="true" aria-label="English">EN</button><button data-lang="id" aria-pressed="false" aria-label="Bahasa Indonesia">ID</button></div></header>
 <main>
-<canvas id="intro" role="img" aria-label="Logo Betalogika"></canvas>
+<canvas id="intro" role="img" aria-label="Betalogika logo" data-id-aria-label="Logo Betalogika"></canvas>
 <div class="lead wrap">
-<h1>Game dan aplikasi mandiri dari Betalogika</h1>
-<div><p>Semua project yang dibuat Betalogika sejak 2020 ada di sini, dari yang baru disiapkan sampai yang sudah dihentikan.</p>
-<div class="acts"><a class="btn solid" href="#project">Lihat project</a><a class="btn" href="/portofolio/">Portofolio founder</a></div></div>
+<h1><span lang="en">Games and apps by Betalogika</span><span lang="id">Game dan aplikasi dari Betalogika</span></h1>
+<div><p><span lang="en">Every project Betalogika has made since 2020 is here, from the ones getting ready for release to the ones that have been discontinued.</span><span lang="id">Semua project yang dibuat Betalogika sejak 2020 ada di sini, dari yang baru disiapkan sampai yang sudah dihentikan.</span></p>
+<div class="acts"><a class="btn solid" href="#project"><span lang="en">See the projects</span><span lang="id">Lihat project</span></a><a class="btn" href="/portofolio/"><span lang="en">Founder’s portfolio</span><span lang="id">Portofolio founder</span></a></div></div>
 </div>
 
 <div id="project">
 <div class="zig" style="--c:#33296b"></div>
 <!-- Game: salin satu <section class="game"> untuk menambah game baru -->
-<section class="game aina">
-<picture><source media="(min-width:861px)" srcset="/assets/games/aina-tall.webp"><img class="art" src="/assets/games/aina.webp" alt="Layar judul Aina: Dream Runner, Aina berlari di dunia mimpi pada malam hari" width="1440" height="900"></picture>
+<section class="game aina" data-ai="made">
+<picture><source media="(min-width:861px)" srcset="/assets/games/aina-tall.webp"><img class="art" src="/assets/games/aina.webp" alt="Aina: Dream Runner title screen, Aina running through a dream world at night" data-id-alt="Layar judul Aina: Dream Runner, Aina berlari di dunia mimpi pada malam hari" width="1440" height="900"></picture>
 <div class="txt"><h2>Aina: Dream Runner</h2>
-<p>Lari di dunia mimpi sambil belajar berhitung, suku kata, dan huruf hijaiyah.</p>
-<ul><li>Hindari halangan di tiga jalur, lalu jawab pertanyaan dari teman baru di akhir setiap night</li><li>Jenis soal, durasi, dan kecepatan lari bisa diatur sesuai kemampuan anak</li><li>100 gaun untuk dibuka di Dress room</li><li>Tanpa iklan, tanpa pembelian, dan bisa dimainkan tanpa internet</li></ul>
-<p class="state">Android, sedang disiapkan untuk Google Play</p>
-<div class="acts"><a class="btn solid" href="/privacy-policy/aina-dream-runner/">Kebijakan privasi</a></div>
-<img class="shot" src="/assets/games/aina-dress.webp" alt="Dress room dengan pilihan gaun" width="1440" height="900" loading="lazy"></div>
+<p><span lang="en">Run through a dream world while learning to count, read syllables, and recognize hijaiyah letters.</span><span lang="id">Lari di dunia mimpi sambil belajar berhitung, suku kata, dan huruf hijaiyah.</span></p>
+<ul><li><span lang="en">Dodge obstacles across three lanes, then answer a question from a new friend at the end of each night</span><span lang="id">Hindari halangan di tiga jalur, lalu jawab pertanyaan dari teman baru di akhir setiap night</span></li><li><span lang="en">Question types, night length, and running speed can be adjusted to suit the child</span><span lang="id">Jenis soal, durasi, dan kecepatan lari bisa diatur sesuai kemampuan anak</span></li><li><span lang="en">100 dresses to unlock in the Dress room</span><span lang="id">100 gaun untuk dibuka di Dress room</span></li><li><span lang="en">No ads, no purchases, and playable offline</span><span lang="id">Tanpa iklan, tanpa pembelian, dan bisa dimainkan tanpa internet</span></li></ul>
+<p class="state"><span lang="en">Android, getting ready for Google Play</span><span lang="id">Android, sedang disiapkan untuk Google Play</span></p>
+<div class="acts"><a class="btn solid" href="/privacy-policy/aina-dream-runner/"><span lang="en">Privacy policy</span><span lang="id">Kebijakan privasi</span></a></div>
+<img class="shot" src="/assets/games/aina-dress.webp" alt="Dress room with dresses to choose from" data-id-alt="Dress room dengan pilihan gaun" width="1440" height="900" loading="lazy"></div>
 </section>
-<section class="game circuit">
-<picture><source media="(min-width:861px)" srcset="/assets/games/circuit-tall.webp"><img class="art" src="/assets/games/circuit.webp" alt="Layar judul The Circuit: Distrik X, kota dengan tiang listrik saat matahari terbenam" width="1440" height="900" loading="lazy"></picture>
+<section class="game circuit" data-ai="made">
+<picture><source media="(min-width:861px)" srcset="/assets/games/circuit-tall.webp"><img class="art" src="/assets/games/circuit.webp" alt="The Circuit: Distrik X title screen, a city with power lines at sunset" data-id-alt="Layar judul The Circuit: Distrik X, kota dengan tiang listrik saat matahari terbenam" width="1440" height="900" loading="lazy"></picture>
 <div class="txt"><h2>The Circuit: Distrik X</h2>
-<p>Listrik di distrik X terus padam. Kamu adalah Dontol, teknisi baru di Kota Bogem, dan tugasmu mencari tahu sebabnya.</p>
-<ul><li>65 puzzle cerita dan 20 puzzle bonus, dengan arus dan tegangan yang dihitung sungguhan</li><li>Empat tokoh yang mengingat pilihanmu dan enam ending</li><li>Petunjuk bertahap dan buku catatan rumus untuk yang baru belajar listrik</li><li>Tanpa iklan, tanpa pembelian, dan bisa dimainkan tanpa internet</li></ul>
-<p class="state">Android, sedang disiapkan untuk Google Play</p>
-<div class="acts"><a class="btn solid" href="/privacy-policy/the-circuit-distrik-x/">Kebijakan privasi</a></div>
-<img class="shot" src="/assets/games/circuit-kantor.webp" alt="Dontol di kantor tenaga listrik" width="1440" height="900" loading="lazy"></div>
+<p><span lang="en">The power in Distrik X keeps going out. You are Dontol, a new technician in Kota Bogem, and it’s your job to find out why.</span><span lang="id">Listrik di distrik X terus padam. Kamu adalah Dontol, teknisi baru di Kota Bogem, dan tugasmu mencari tahu sebabnya.</span></p>
+<ul><li><span lang="en">65 story puzzles and 20 bonus puzzles, with current and voltage calculated for real</span><span lang="id">65 puzzle cerita dan 20 puzzle bonus, dengan arus dan tegangan yang dihitung sungguhan</span></li><li><span lang="en">Four characters who remember your choices, and six endings</span><span lang="id">Empat tokoh yang mengingat pilihanmu dan enam ending</span></li><li><span lang="en">Step-by-step hints and a formula notebook for anyone new to electricity</span><span lang="id">Petunjuk bertahap dan buku catatan rumus untuk yang baru belajar listrik</span></li><li><span lang="en">No ads, no purchases, and playable offline</span><span lang="id">Tanpa iklan, tanpa pembelian, dan bisa dimainkan tanpa internet</span></li></ul>
+<p class="state"><span lang="en">Android, getting ready for Google Play</span><span lang="id">Android, sedang disiapkan untuk Google Play</span></p>
+<div class="acts"><a class="btn solid" href="/privacy-policy/the-circuit-distrik-x/"><span lang="en">Privacy policy</span><span lang="id">Kebijakan privasi</span></a></div>
+<img class="shot" src="/assets/games/circuit-kantor.webp" alt="Dontol in the power company office" data-id-alt="Dontol di kantor tenaga listrik" width="1440" height="900" loading="lazy"></div>
 </section>
 </div>
 
 <section class="band wrap">
-<h2>Aplikasi</h2>
+<h2><span lang="en">Apps</span><span lang="id">Aplikasi</span></h2>
 <div class="apps">
 <!-- Aplikasi: salin satu <article class="app"> untuk menambah aplikasi baru -->
 <!-- IdeBizniz -->
-<article class="app">
-<img class="pic" src="/assets/portfolio/idebizniz.webp" alt="Tampilan IdeBizniz" width="840" height="560" loading="lazy">
-<div><h3>IdeBizniz</h3><p>Validasi ide bisnismu dengan AI dalam waktu kurang dari 30 detik. Pilih penilainya: penasihat profesional, teman yang terlalu jujur, atau orang nyolot.</p></div>
-<div class="meta"><p class="state">Rilis, pengembangan selesai</p><p>Januari 2025 sampai Desember 2026</p><a href="https://idebizniz.vercel.app/">Buka IdeBizniz</a><br></div>
+<article class="app" data-ai="assisted">
+<img class="pic" src="/assets/portfolio/idebizniz.webp" alt="IdeBizniz screens" data-id-alt="Tampilan IdeBizniz" width="840" height="560" loading="lazy">
+<div><h3>IdeBizniz</h3><p><span lang="en">Validate your business idea with AI in less than 30 seconds. Pick your reviewer: a professional advisor, an overly honest friend, or a snarky critic.</span><span lang="id">Validasi ide bisnismu dengan AI dalam waktu kurang dari 30 detik. Pilih penilainya: penasihat profesional, teman yang terlalu jujur, atau orang nyolot.</span></p></div>
+<div class="meta"><p class="state"><span lang="en">Released, development ended</span><span lang="id">Rilis, pengembangan selesai</span></p><p><span lang="en">January 2025 to December 2026</span><span lang="id">Januari 2025 sampai Desember 2026</span></p><a href="https://idebizniz.vercel.app/"><span lang="en">Open IdeBizniz</span><span lang="id">Buka IdeBizniz</span></a><br></div>
 </article>
 <!-- Dokutah -->
-<article class="app">
+<article class="app" data-ai="assisted">
 <div class="pic word" aria-hidden="true">Dokutah</div>
-<div><h3>Dokutah</h3><p>Layanan AI untuk tenaga kesehatan, khususnya dokter.</p></div>
-<div class="meta"><p class="state">Dihentikan sebelum rilis</p><p>Januari sampai April 2026</p></div>
+<div><h3>Dokutah</h3><p><span lang="en">AI services for health workers, especially doctors.</span><span lang="id">Layanan AI untuk tenaga kesehatan, khususnya dokter.</span></p></div>
+<div class="meta"><p class="state"><span lang="en">Stopped before release</span><span lang="id">Dihentikan sebelum rilis</span></p><p><span lang="en">January to April 2026</span><span lang="id">Januari sampai April 2026</span></p></div>
 </article>
 <!-- KampusNexa -->
-<article class="app">
+<article class="app" data-ai="assisted">
 <div class="pic word" aria-hidden="true">KampusNexa</div>
-<div><h3>KampusNexa</h3><p>Sistem informasi akademik untuk perguruan tinggi.</p></div>
-<div class="meta"><p class="state">Dihentikan sebelum rilis</p><p>Oktober 2025</p><a href="https://kampusnexa.netlify.app">Lihat prototipe</a><br></div>
+<div><h3>KampusNexa</h3><p><span lang="en">An academic information system for higher education.</span><span lang="id">Sistem informasi akademik untuk perguruan tinggi.</span></p></div>
+<div class="meta"><p class="state"><span lang="en">Stopped before release</span><span lang="id">Dihentikan sebelum rilis</span></p><p><span lang="en">October 2025</span><span lang="id">Oktober 2025</span></p><a href="https://kampusnexa.netlify.app"><span lang="en">See the prototype</span><span lang="id">Lihat prototipe</span></a><br></div>
 </article>
 <!-- Halo Kak -->
-<article class="app">
-<img class="pic" style="object-fit:contain;outline:2px solid;outline-offset:-2px" src="/halokak/assets/assets/ill_home_header.jpg" alt="Ilustrasi Halo Kak" loading="lazy">
-<div><h3>Halo Kak</h3><p>Platform mentoring untuk bertemu mentor atau konsultan di bidang yang kamu inginkan.</p></div>
-<div class="meta"><p class="state">Dihentikan sebelum rilis</p><p>Agustus 2022</p><a href="/halokak/">Lihat prototipe</a><br></div>
+<article class="app" data-ai="none">
+<img class="pic" style="object-fit:contain;outline:2px solid;outline-offset:-2px" src="/halokak/assets/assets/ill_home_header.jpg" alt="Halo Kak illustration" data-id-alt="Ilustrasi Halo Kak" loading="lazy">
+<div><h3>Halo Kak</h3><p><span lang="en">A mentoring platform for meeting mentors or consultants in the field you want.</span><span lang="id">Platform mentoring untuk bertemu mentor atau konsultan di bidang yang kamu inginkan.</span></p></div>
+<div class="meta"><p class="state"><span lang="en">Stopped before release</span><span lang="id">Dihentikan sebelum rilis</span></p><p><span lang="en">August 2022</span><span lang="id">Agustus 2022</span></p><a href="/halokak/"><span lang="en">See the prototype</span><span lang="id">Lihat prototipe</span></a><br></div>
 </article>
 <!-- Rental Club -->
-<article class="app">
+<article class="app" data-ai="none">
 <div class="pic word" aria-hidden="true">Rental Club</div>
-<div><h3>Rental Club</h3><p>Platform untuk menyewa jasa dan barang.</p></div>
-<div class="meta"><p class="state">Dihentikan sebelum rilis</p><p>Februari 2021</p></div>
+<div><h3>Rental Club</h3><p><span lang="en">A platform for renting services and goods.</span><span lang="id">Platform untuk menyewa jasa dan barang.</span></p></div>
+<div class="meta"><p class="state"><span lang="en">Stopped before release</span><span lang="id">Dihentikan sebelum rilis</span></p><p><span lang="en">February 2021</span><span lang="id">Februari 2021</span></p></div>
 </article>
 <!-- Situsta -->
-<article class="app">
-<img class="pic" src="/assets/portfolio/situsta.webp" alt="Tampilan Situsta" width="840" height="560" loading="lazy">
-<div><h3>Situsta</h3><p>Pantau situs milikmu dari HP. Kalau ada yang tidak bekerja, notifikasinya langsung masuk.</p></div>
-<div class="meta"><p class="state">Rilis, pengembangan selesai</p><p>Desember 2020</p><a href="https://play.google.com/store/apps/details?id=com.betalogika.situsta">Google Play</a><br><a href="https://trakteer.id/betalogika/post/situsta-2ZtON#page-menu">Halaman rilis</a><br></div>
+<article class="app" data-ai="none">
+<img class="pic" src="/assets/portfolio/situsta.webp" alt="Situsta screens" data-id-alt="Tampilan Situsta" width="840" height="560" loading="lazy">
+<div><h3>Situsta</h3><p><span lang="en">Monitor your websites from your phone. If one stops working, you get a notification right away.</span><span lang="id">Pantau situs milikmu dari HP. Kalau ada yang tidak bekerja, notifikasinya langsung masuk.</span></p></div>
+<div class="meta"><p class="state"><span lang="en">Released, development ended</span><span lang="id">Rilis, pengembangan selesai</span></p><p><span lang="en">December 2020</span><span lang="id">Desember 2020</span></p><a href="https://play.google.com/store/apps/details?id=com.betalogika.situsta">Google Play</a><br><a href="https://trakteer.id/betalogika/post/situsta-2ZtON#page-menu"><span lang="en">Release page</span><span lang="id">Halaman rilis</span></a><br></div>
 </article>
 <!-- Capshion -->
-<article class="app">
-<img class="pic" src="/assets/portfolio/capshion.webp" alt="Tampilan Capshion" width="840" height="560" loading="lazy">
-<div><h3>Capshion</h3><p>Kelola gaya berpakaianmu dengan foto dan penanda di setiap fotonya.</p></div>
-<div class="meta"><p class="state">Rilis, pengembangan selesai</p><p>Agustus 2020</p><a href="https://play.google.com/store/apps/details?id=com.betalogika.capshion">Google Play</a><br><a href="https://trakteer.id/capshion">Halaman resmi</a><br></div>
+<article class="app" data-ai="none">
+<img class="pic" src="/assets/portfolio/capshion.webp" alt="Capshion screens" data-id-alt="Tampilan Capshion" width="840" height="560" loading="lazy">
+<div><h3>Capshion</h3><p><span lang="en">Manage your style with photos and tags on each one.</span><span lang="id">Kelola gaya berpakaianmu dengan foto dan penanda di setiap fotonya.</span></p></div>
+<div class="meta"><p class="state"><span lang="en">Released, development ended</span><span lang="id">Rilis, pengembangan selesai</span></p><p><span lang="en">August 2020</span><span lang="id">Agustus 2020</span></p><a href="https://play.google.com/store/apps/details?id=com.betalogika.capshion">Google Play</a><br><a href="https://trakteer.id/capshion"><span lang="en">Official page</span><span lang="id">Halaman resmi</span></a><br></div>
 </article>
 </div>
 </section>
@@ -98,12 +106,13 @@
 <div class="zig" style="--c:#000"></div>
 <section class="dark"><div class="band wrap top">
 <div><h2>Founder: Suryo Satrio</h2>
-<p>Software engineer di bidang pengembangan perangkat lunak, aplikasi mobile, dan quality assurance. Saat ini Guest Experience Lead di Azoo Inc. (Wasimil), Kyoto. Lulusan S2 Teknologi Informasi Universitas Indonesia.</p>
-<div class="acts" style="--b:#fff;--t:#000"><a class="btn solid" href="/portofolio/">Portofolio</a><a class="btn" href="/cv/">CV</a></div></div>
+<p><span lang="en">Software engineer working in software development, mobile apps, and quality assurance. Currently Guest Experience Lead at Azoo Inc. (Wasimil), Kyoto. Holds a Master’s Degree in Information Technology from Universitas Indonesia.</span><span lang="id">Software engineer di bidang pengembangan perangkat lunak, aplikasi mobile, dan quality assurance. Saat ini Guest Experience Lead di Azoo Inc. (Wasimil), Kyoto. Lulusan S2 Teknologi Informasi Universitas Indonesia.</span></p>
+<div class="acts" style="--b:#fff;--t:#000"><a class="btn solid" href="/portofolio/"><span lang="en">Portfolio</span><span lang="id">Portofolio</span></a><a class="btn" href="/cv/">CV</a></div></div>
 <div class="mosaic"><img src="/assets/portfolio/kapiler.webp" alt="" width="840" height="560" loading="lazy"><img src="/assets/portfolio/amanbos.webp" alt="" width="840" height="560" loading="lazy"><img src="/assets/portfolio/setoko.webp" alt="" width="840" height="560" loading="lazy"><img src="/assets/portfolio/trakindo.webp" alt="" width="840" height="560" loading="lazy"><img src="/assets/portfolio/love-tki.webp" alt="" width="840" height="560" loading="lazy"><img src="/assets/portfolio/bawa-berkah.webp" alt="" width="840" height="560" loading="lazy"></div>
 </div></section>
 </main>
-<footer class="dark"><div class="foot wrap"><span>Betalogika</span><a href="mailto:betalogika@gmail.com">betalogika@gmail.com</a><a href="https://trakteer.id/betalogika/tip">Sawer di Trakteer</a><a href="/privacy-policy/">Kebijakan privasi</a></div></footer>
+<footer class="dark"><div class="foot wrap"><p><span lang="en">Some projects on this site were made with the help of AI. Details are listed on each project.</span><span lang="id">Sebagian project di situs ini dibuat dengan bantuan AI. Keterangannya tercantum di masing-masing project.</span> <a href="/disclaimer/"><span lang="en">Read the disclaimer</span><span lang="id">Baca disclaimer</span></a></p><span>Betalogika</span><a href="mailto:betalogika@gmail.com">betalogika@gmail.com</a><a href="https://trakteer.id/betalogika/tip"><span lang="en">Tip on Trakteer</span><span lang="id">Sawer di Trakteer</span></a><a href="/privacy-policy/"><span lang="en">Privacy policies</span><span lang="id">Kebijakan privasi</span></a></div></footer>
+<script src="/assets/site.js"></script>
 <script src="/assets/betalogika-intro.js"></script>
 <script>
 {

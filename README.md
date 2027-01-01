@@ -22,7 +22,19 @@ Semua halaman adalah HTML biasa, tanpa proses build. Perubahan di branch `main` 
 | CV founder | `cv/index.html` |
 | Daftar kebijakan privasi | `privacy-policy/index.html` |
 | Halaman support dan tautan sawer | `support/index.html` |
+| Disclaimer | `disclaimer/index.html` |
 | Tampilan | `assets/site.css` |
+| Teks label AI dan pilihan bahasa | `assets/site.js` |
+
+Mengubah label AI sebuah project: cari kartunya di `index.html` dan `portofolio/index.html`, lalu ganti nilai `data-ai`.
+
+| Nilai | Label |
+| ------ | ------ |
+| `none` | 🧠 Tanpa AI |
+| `assisted` | 🤝 Dibantu AI |
+| `made` | 🤖 Dibuat dengan AI |
+
+Mengubah teks: setiap kalimat ditulis dua kali, di `<span lang="en">` dan `<span lang="id">`. Ubah keduanya. Bahasa Inggris adalah default, dan tautan dengan `?lang=id` langsung membuka versi Indonesia.
 
 Menambah kebijakan privasi:
 

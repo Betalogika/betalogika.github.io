@@ -14,12 +14,32 @@ a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offs
 .band{padding-block:clamp(40px,6vw,80px)}
 .dark{background:#000;color:#fff}
 
+/* Bahasa: teks ditulis berpasangan, <span lang="en"> dan <span lang="id"> */
+html[lang=en] [lang=id],html[lang=id] [lang=en]{display:none}
+
 /* Navigasi */
 .nav{display:flex;align-items:center;gap:4px clamp(14px,2.4vw,32px);padding-block:10px}
 .nav a{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;text-decoration:none}
 .nav a:hover,.nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
 .nav .home{margin-right:auto;font-size:22px;font-weight:700;text-decoration:none}
 .nav img{width:44px;height:44px}
+.links{display:flex;align-items:center;gap:inherit}
+.lang{display:flex}
+.lang button{min-height:44px;min-width:44px;padding:0 8px;justify-content:center;font-size:16px}
+.lang button+button{border-left:0}
+.lang button[aria-pressed=true]{background:#000;color:#fff;border-color:#000;text-decoration:none}
+
+/* Label AI */
+.tag{display:inline-flex;gap:6px;align-items:center;border:2px solid currentColor;padding:2px 10px;font-weight:600;font-size:16px;line-height:1.4}
+.tag.assisted{border-style:dashed}.tag.none{border-width:1px;padding:3px 11px}
+.ai{margin-top:4px}
+.ai summary{display:flex;width:fit-content;align-items:center;gap:8px;min-height:44px;cursor:pointer;list-style:none}
+.ai summary::-webkit-details-marker{display:none}
+.ai summary::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.ai[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.ai summary:focus-visible{outline:3px solid currentColor;outline-offset:1px}
+.ai p,.app .ai p,.works .ai p{margin:0 0 8px;font-weight:400}
+.labels{margin:16px 0 0}.labels dt{margin-top:16px}.labels dd{margin:6px 0 0}
 
 /* Tombol */
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
@@ -41,6 +61,7 @@ a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offs
 .game .shot{margin-top:24px;width:min(100%,360px);image-rendering:pixelated}
 .state{font-weight:600}
 .aina{background:#33296b;color:#fff6e3;--b:#ffd34d;--t:#241a3a}
+.circuit .art{object-position:top}
 .circuit{background:#2e1a3f;color:#fff3d9;--b:#ffd257;--t:#2e1a3f}
 .app{display:grid;grid-template-columns:240px minmax(0,1fr) 230px;gap:20px 36px;border-top:2px solid;padding-block:26px;align-items:start}
 .app:last-child{border-bottom:2px solid}
@@ -76,12 +97,12 @@ a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offs
 .policies{margin-top:36px}
 
 .foot{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;padding-block:28px}
-.foot a{padding-block:8px}.foot span{margin-right:auto}
+.foot p{flex:1 0 100%;max-width:none;margin:0 0 8px}.foot p a{display:inline-block}.foot a{padding-block:8px}.foot>span{margin-right:auto}
 
 @media(max-width:860px){.game,.game:nth-of-type(even){grid-template-columns:minmax(0,1fr)}.game picture{order:0!important;aspect-ratio:16/10}.app{grid-template-columns:180px minmax(0,1fr)}.app .meta{grid-column:2}}
-@media(max-width:600px){body{font-size:17px}.nav{gap:clamp(6px,2.4vw,14px);font-size:clamp(15px,4.1vw,16px)}.nav .home span{display:none}.app{grid-template-columns:minmax(0,1fr)}.app .meta{grid-column:1}.app .pic{max-width:300px}.cv>section{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){body{font-size:17px}.nav{flex-wrap:wrap;gap:0 14px}.links{order:3;flex:1 0 100%;justify-content:space-between;font-size:16px}.app{grid-template-columns:minmax(0,1fr)}.app .meta{grid-column:1}.app .pic{max-width:300px}.cv>section{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{@page{size:A4;margin:14mm 15mm}
- .nav,.foot,.acts,.zig{display:none}body{font-size:10.5pt;line-height:1.35}.wrap{padding:0}.band{padding:0}
+ .nav,footer,.acts,.zig{display:none}body{font-size:10.5pt;line-height:1.35}.wrap{padding:0}.band{padding:0}
  h1{font-size:24pt}.cv h2{font-size:12.5pt}.cv h3{font-size:12pt}.cv>section{grid-template-columns:32mm minmax(0,1fr);gap:0 6mm;border-top-width:1px;padding-block:9px;margin-top:10px}
  p{margin-top:5px}ul{margin-top:4px}li{margin:1px 0;break-inside:avoid}.role,h3{break-after:avoid}.job+.job{margin-top:12px}}

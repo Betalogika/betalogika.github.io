@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Suryo Satrio, portfolio</title>
+<title data-id="Suryo Satrio, portofolio">Suryo Satrio, portfolio</title>
 <meta name="description" content="31 mobile and web projects by Suryo Satrio, founder of Betalogika, from 2016 to today.">
 <meta property="og:title" content="Suryo Satrio, portfolio">
 <meta property="og:description" content="31 mobile and web projects by Suryo Satrio, founder of Betalogika, from 2016 to today.">
@@ -12,185 +12,194 @@
 <link rel="canonical" href="https://betalogika.github.io/portofolio/">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
+<script>
+// Bahasa: ?lang=id di alamat, lalu pilihan terakhir, lalu Inggris
+{
+  let l = new URLSearchParams(location.search).get('lang');
+  try { l = l || localStorage.getItem('lang') } catch {}
+  if (l === 'id') document.documentElement.lang = 'id';
+}
+</script>
 </head>
 <body>
-<nav class="nav wrap" aria-label="Main"><a class="home" href="/"><img src="/assets/logo.svg" alt="Betalogika" width="44" height="44"><span aria-hidden="true">Betalogika</span></a><a href="/#project">Projects</a><a href="/portofolio/" aria-current=page>Portfolio</a><a href="/cv/">CV</a><a href="/privacy-policy/">Privacy</a><a href="/support/">Support</a></nav>
+<header class="nav wrap"><a class="home" href="/"><img src="/assets/logo.svg" alt="Betalogika" width="44" height="44"><span aria-hidden="true">Betalogika</span></a><nav class="links" aria-label="Main"><a href="/#project"><span lang="en">Projects</span><span lang="id">Project</span></a><a href="/portofolio/" aria-current=page><span lang="en">Portfolio</span><span lang="id">Portofolio</span></a><a href="/cv/">CV</a><a href="/privacy-policy/"><span lang="en">Privacy</span><span lang="id">Privasi</span></a><a href="/support/">Support</a></nav><div class="lang" role="group" aria-label="Language / Bahasa"><button data-lang="en" aria-pressed="true" aria-label="English">EN</button><button data-lang="id" aria-pressed="false" aria-label="Bahasa Indonesia">ID</button></div></header>
 <main>
 <section class="dark"><div class="band wrap top">
 <div><h1>Suryo Satrio</h1>
-<p>Founder of Betalogika. 31 mobile and web projects since 2016, in health care, hospitality, logistics, and commerce.</p>
-<div class="acts" style="--b:#fff;--t:#000"><a class="btn solid" href="/cv/">Read the CV</a><a class="btn" href="https://www.linkedin.com/in/suryo-satrio-53164258">LinkedIn</a><a class="btn" href="mailto:suryosatrio13@gmail.com">Email</a></div></div>
+<p><span lang="en">Founder of Betalogika. 31 mobile and web projects since 2016, in health care, hospitality, logistics, and commerce.</span><span lang="id">Founder Betalogika. 31 project mobile dan web sejak 2016, di bidang kesehatan, perhotelan, logistik, dan perdagangan.</span></p>
+<div class="acts" style="--b:#fff;--t:#000"><a class="btn solid" href="/cv/"><span lang="en">Read the CV</span><span lang="id">Baca CV</span></a><a class="btn" href="https://www.linkedin.com/in/suryo-satrio-53164258">LinkedIn</a><a class="btn" href="mailto:suryosatrio13@gmail.com">Email</a></div></div>
 <div class="mosaic"><img src="/assets/portfolio/housekeeping.webp" alt="" width="840" height="560"><img src="/assets/portfolio/kp-dokter.webp" alt="" width="840" height="560"><img src="/assets/portfolio/setoko.webp" alt="" width="840" height="560"><img src="/assets/portfolio/ui-connect.webp" alt="" width="840" height="560"><img src="/assets/portfolio/medigo.webp" alt="" width="840" height="560"><img src="/assets/portfolio/kapiler.webp" alt="" width="840" height="560"><img src="/assets/portfolio/trakindo.webp" alt="" width="840" height="560"><img src="/assets/portfolio/love-tki.webp" alt="" width="840" height="560"><img src="/assets/portfolio/amanbos.webp" alt="" width="840" height="560"></div>
 </div></section>
 <div class="band wrap">
-<div class="filter" role="group" aria-label="Filter by platform"><button data-f="" aria-pressed="true">All</button><button data-f="mobile" aria-pressed="false">Mobile</button><button data-f="web" aria-pressed="false">Web</button></div>
+<div class="filter" role="group" aria-label="Filter by platform" data-id-aria-label="Saring menurut platform"><button data-f="" aria-pressed="true"><span lang="en">All</span><span lang="id">Semua</span></button><button data-f="mobile" aria-pressed="false">Mobile</button><button data-f="web" aria-pressed="false">Web</button></div>
 <section class="co">
-<header><h2>Wasimil</h2><p>Azoo Inc., Kyoto, 2026 to present</p></header>
+<header><h2>Wasimil</h2><p><span lang="en">Azoo Inc., Kyoto, 2026 to present</span><span lang="id">Azoo Inc., Kyoto, 2026 sampai sekarang</span></p></header>
 <div class="works">
-<article data-k="web">
-<img class="pic" src="/assets/portfolio/wasimil-pms.webp" alt="Wasimil PMS screens" width="840" height="560" loading="lazy">
-<h3>Wasimil PMS</h3><p>April 2026 to present</p><p>An AI-driven property management system that runs hotel operations in one place.</p><p class="tech">Web. React, JavaScript</p>
+<article data-k="web" data-ai="assisted">
+<img class="pic" src="/assets/portfolio/wasimil-pms.webp" alt="Wasimil PMS screens" data-id-alt="Tampilan Wasimil PMS" width="840" height="560" loading="lazy">
+<h3>Wasimil PMS</h3><p><span lang="en">April 2026 to present</span><span lang="id">April 2026 sampai sekarang</span></p><p><span lang="en">An AI-driven property management system that runs hotel operations in one place.</span><span lang="id">Sistem manajemen properti berbasis AI yang menjalankan operasional hotel di satu tempat.</span></p><p class="tech">Web. React, JavaScript</p>
 </article>
-<article data-k="web">
-<img class="pic" src="/assets/portfolio/guest-portal.webp" alt="Guest Portal screens" width="840" height="560" loading="lazy">
-<h3>Guest Portal</h3><p>April 2026 to present</p><p>Guest self-service for the hotel PMS: online check-in, folio review, self check-out, and in-stay chat and video. Real-time messaging, multi-provider payments, and 16 languages.</p><p class="tech">Web. React, JavaScript</p>
+<article data-k="web" data-ai="assisted">
+<img class="pic" src="/assets/portfolio/guest-portal.webp" alt="Guest Portal screens" data-id-alt="Tampilan Guest Portal" width="840" height="560" loading="lazy">
+<h3>Guest Portal</h3><p><span lang="en">April 2026 to present</span><span lang="id">April 2026 sampai sekarang</span></p><p><span lang="en">Guest self-service for the hotel PMS: online check-in, folio review, self check-out, and in-stay chat and video. Real-time messaging, multi-provider payments, and 16 languages.</span><span lang="id">Layanan mandiri tamu untuk PMS hotel: check-in online, pengecekan folio, check-out mandiri, serta chat dan video selama menginap. Pesan real-time, pembayaran lewat banyak penyedia, dan 16 bahasa.</span></p><p class="tech">Web. React, JavaScript</p>
 </article>
-<article data-k="web">
-<img class="pic" src="/assets/portfolio/booking-engine.webp" alt="Booking Engine screens" width="840" height="560" loading="lazy">
-<h3>Booking Engine</h3><p>April 2026 to present</p><p>An embeddable, multi-tenant booking widget. Hotel guests search, price, and book a stay without logging in, with live GraphQL pricing and availability, multiple payment providers, and 13 languages.</p><p class="tech">Web. React, JavaScript</p>
+<article data-k="web" data-ai="assisted">
+<img class="pic" src="/assets/portfolio/booking-engine.webp" alt="Booking Engine screens" data-id-alt="Tampilan Booking Engine" width="840" height="560" loading="lazy">
+<h3>Booking Engine</h3><p><span lang="en">April 2026 to present</span><span lang="id">April 2026 sampai sekarang</span></p><p><span lang="en">An embeddable, multi-tenant booking widget. Hotel guests search, price, and book a stay without logging in, with live GraphQL pricing and availability, multiple payment providers, and 13 languages.</span><span lang="id">Widget pemesanan multi-tenant yang bisa dipasang di situs lain. Tamu hotel mencari kamar, melihat harga, dan memesan tanpa login, dengan harga dan ketersediaan langsung lewat GraphQL, beberapa penyedia pembayaran, dan 13 bahasa.</span></p><p class="tech">Web. React, JavaScript</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/housekeeping.webp" alt="Housekeeping Mobile App screens" width="840" height="560" loading="lazy">
-<h3>Housekeeping Mobile App</h3><p>April 2026 to present</p><p>Room task management, notes, and voice dictation for hotel housekeeping staff, on a shared GraphQL backend. Japanese and English.</p><p class="tech">Mobile. React Native, Expo</p>
+<article data-k="mobile" data-ai="assisted">
+<img class="pic" src="/assets/portfolio/housekeeping.webp" alt="Housekeeping Mobile App screens" data-id-alt="Tampilan Housekeeping Mobile App" width="840" height="560" loading="lazy">
+<h3>Housekeeping Mobile App</h3><p><span lang="en">April 2026 to present</span><span lang="id">April 2026 sampai sekarang</span></p><p><span lang="en">Room task management, notes, and voice dictation for hotel housekeeping staff, on a shared GraphQL backend. Japanese and English.</span><span lang="id">Pengelolaan tugas kamar, catatan, dan dikte suara untuk staf housekeeping hotel, dengan backend GraphQL bersama. Tersedia dalam bahasa Jepang dan Inggris.</span></p><p class="tech">Mobile. React Native, Expo</p>
 </article>
-<article data-k="web">
-<img class="pic" src="/assets/portfolio/test-pilot.webp" alt="Test Pilot screens" width="840" height="560" loading="lazy">
-<h3>Test Pilot</h3><p>April to June 2026</p><p>An internal browser test automation platform with AI-assisted test generation, Gemini-powered self-healing for broken selectors, folder-based sharing, and a CI failure triage inbox.</p><p class="tech">Web. FastAPI, Python</p>
+<article data-k="web" data-ai="assisted">
+<img class="pic" src="/assets/portfolio/test-pilot.webp" alt="Test Pilot screens" data-id-alt="Tampilan Test Pilot" width="840" height="560" loading="lazy">
+<h3>Test Pilot</h3><p><span lang="en">April to June 2026</span><span lang="id">April sampai Juni 2026</span></p><p><span lang="en">An internal browser test automation platform with AI-assisted test generation, Gemini-powered self-healing for broken selectors, folder-based sharing, and a CI failure triage inbox.</span><span lang="id">Platform internal untuk otomasi pengujian browser, dengan pembuatan tes berbantuan AI, perbaikan otomatis selector yang rusak dengan Gemini, berbagi lewat folder, dan kotak masuk untuk memilah kegagalan CI.</span></p><p class="tech">Web. FastAPI, Python</p>
 </article>
 </div>
 </section>
 <section class="co">
-<header><h2>Klinik Pintar</h2><p>Jakarta, 2022 to 2026</p></header>
+<header><h2>Klinik Pintar</h2><p><span lang="en">Jakarta, 2022 to 2026</span><span lang="id">Jakarta, 2022 sampai 2026</span></p></header>
 <div class="works">
-<article data-k="mobile web">
-<img class="pic" src="/assets/portfolio/kp-dokter.webp" alt="KP Dokter screens" width="840" height="560" loading="lazy">
-<h3>KP Dokter</h3><p>March 2025 to May 2026</p><p>A multi-platform app for clinic doctors to manage patient services, with offline mode.</p><p class="tech">Android, iOS, web, desktop. Dart, Flutter</p>
+<article data-k="mobile web" data-ai="none">
+<img class="pic" src="/assets/portfolio/kp-dokter.webp" alt="KP Dokter screens" data-id-alt="Tampilan KP Dokter" width="840" height="560" loading="lazy">
+<h3>KP Dokter</h3><p><span lang="en">March 2025 to May 2026</span><span lang="id">Maret 2025 sampai Mei 2026</span></p><p><span lang="en">A multi-platform app for clinic doctors to manage patient services, with offline mode.</span><span lang="id">Aplikasi multi-platform untuk dokter klinik dalam mengelola layanan pasien, dengan mode offline.</span></p><p class="tech">Android, iOS, web, desktop. Dart, Flutter</p>
 </article>
-<article data-k="web">
-<img class="pic" src="/assets/portfolio/akp.webp" alt="Aplikasi Klinik Pintar (AKP) screens" width="840" height="560" loading="lazy">
-<h3>Aplikasi Klinik Pintar (AKP)</h3><p>January 2022 to May 2026</p><p>A platform for clinics to manage patient services such as registration, medical records, and payment.</p><p class="tech">Web. JavaScript, TypeScript</p>
+<article data-k="web" data-ai="none">
+<img class="pic" src="/assets/portfolio/akp.webp" alt="Aplikasi Klinik Pintar (AKP) screens" data-id-alt="Tampilan Aplikasi Klinik Pintar (AKP)" width="840" height="560" loading="lazy">
+<h3>Aplikasi Klinik Pintar (AKP)</h3><p><span lang="en">January 2022 to May 2026</span><span lang="id">Januari 2022 sampai Mei 2026</span></p><p><span lang="en">A platform for clinics to manage patient services such as registration, medical records, and payment.</span><span lang="id">Platform untuk klinik dalam mengelola layanan pasien seperti pendaftaran, rekam medis, dan pembayaran.</span></p><p class="tech">Web. JavaScript, TypeScript</p>
 </article>
-<article data-k="web">
-<img class="pic" src="/assets/portfolio/farmasi-pintar.webp" alt="Farmasi Pintar screens" width="840" height="560" loading="lazy">
-<h3>Farmasi Pintar</h3><p>January 2022 to May 2026</p><p>A supply chain platform and online catalog for clinics to procure drugs, consumables, and other supplies.</p><p class="tech">Web. PHP, JavaScript, TypeScript</p>
+<article data-k="web" data-ai="none">
+<img class="pic" src="/assets/portfolio/farmasi-pintar.webp" alt="Farmasi Pintar screens" data-id-alt="Tampilan Farmasi Pintar" width="840" height="560" loading="lazy">
+<h3>Farmasi Pintar</h3><p><span lang="en">January 2022 to May 2026</span><span lang="id">Januari 2022 sampai Mei 2026</span></p><p><span lang="en">A supply chain platform and online catalog for clinics to procure drugs, consumables, and other supplies.</span><span lang="id">Platform rantai pasok dan katalog online untuk pengadaan obat, bahan habis pakai, dan kebutuhan lain di klinik.</span></p><p class="tech">Web. PHP, JavaScript, TypeScript</p>
 </article>
-<article data-k="web">
-<img class="pic" src="/assets/portfolio/kp-website.webp" alt="KP Website screens" width="840" height="560" loading="lazy">
-<h3>KP Website</h3><p>January 2022 to May 2026</p><p>The Klinik Pintar company website.</p><p class="tech">Web. PHP, JavaScript, TypeScript</p>
+<article data-k="web" data-ai="none">
+<img class="pic" src="/assets/portfolio/kp-website.webp" alt="KP Website screens" data-id-alt="Tampilan KP Website" width="840" height="560" loading="lazy">
+<h3>KP Website</h3><p><span lang="en">January 2022 to May 2026</span><span lang="id">Januari 2022 sampai Mei 2026</span></p><p><span lang="en">The Klinik Pintar company website.</span><span lang="id">Situs perusahaan Klinik Pintar.</span></p><p class="tech">Web. PHP, JavaScript, TypeScript</p>
 </article>
 </div>
 </section>
 <section class="co">
-<header><h2>Sekitar</h2><p>Jakarta, 2021 to 2023</p></header>
+<header><h2>Sekitar</h2><p><span lang="en">Jakarta, 2021 to 2023</span><span lang="id">Jakarta, 2021 sampai 2023</span></p></header>
 <div class="works">
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/sekitar.webp" alt="Sekitar screens" width="840" height="560" loading="lazy">
-<h3>Sekitar</h3><p>January 2022 to April 2023</p><p>A fresh groceries app that makes shopping more interesting.</p><p class="tech">Android. Kotlin</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/sekitar.webp" alt="Sekitar screens" data-id-alt="Tampilan Sekitar" width="840" height="560" loading="lazy">
+<h3>Sekitar</h3><p><span lang="en">January 2022 to April 2023</span><span lang="id">Januari 2022 sampai April 2023</span></p><p><span lang="en">A fresh groceries app that makes shopping more interesting.</span><span lang="id">Aplikasi belanja bahan segar yang membuat belanja lebih menarik.</span></p><p class="tech">Android. Kotlin</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/setoko.webp" alt="Setoko screens" width="840" height="560" loading="lazy">
-<h3>Setoko</h3><p>January 2021 to April 2023</p><p>A free, easy app for creating an online shop website in 12 seconds.</p><p class="tech">Android. Kotlin</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/setoko.webp" alt="Setoko screens" data-id-alt="Tampilan Setoko" width="840" height="560" loading="lazy">
+<h3>Setoko</h3><p><span lang="en">January 2021 to April 2023</span><span lang="id">Januari 2021 sampai April 2023</span></p><p><span lang="en">A free, easy app for creating an online shop website in 12 seconds.</span><span lang="id">Aplikasi gratis dan mudah untuk membuat situs toko online dalam 12 detik.</span></p><p class="tech">Android. Kotlin</p>
 </article>
 </div>
 </section>
 <section class="co">
-<header><h2>UI Connect</h2><p>Jakarta, 2019 to 2023</p></header>
+<header><h2>UI Connect</h2><p><span lang="en">Jakarta, 2019 to 2023</span><span lang="id">Jakarta, 2019 sampai 2023</span></p></header>
 <div class="works">
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/ui-connect.webp" alt="UI Connect screens" width="840" height="560" loading="lazy">
-<h3>UI Connect</h3><p>July 2019 to July 2023</p><p>A social platform for Universitas Indonesia alumni to stay in touch, personally and professionally.</p><p class="tech">Android, iOS. Kotlin, Java, Swift</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/ui-connect.webp" alt="UI Connect screens" data-id-alt="Tampilan UI Connect" width="840" height="560" loading="lazy">
+<h3>UI Connect</h3><p><span lang="en">July 2019 to July 2023</span><span lang="id">Juli 2019 sampai Juli 2023</span></p><p><span lang="en">A social platform for Universitas Indonesia alumni to stay in touch, personally and professionally.</span><span lang="id">Platform sosial bagi alumni Universitas Indonesia untuk tetap terhubung, secara pribadi maupun profesional.</span></p><p class="tech">Android, iOS. Kotlin, Java, Swift</p>
 </article>
 </div>
 </section>
 <section class="co">
-<header><h2>Medigo Indonesia</h2><p>Jakarta, 2018 to 2019</p></header>
+<header><h2>Medigo Indonesia</h2><p><span lang="en">Jakarta, 2018 to 2019</span><span lang="id">Jakarta, 2018 sampai 2019</span></p></header>
 <div class="works">
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/ihc-mobile.webp" alt="IHC Mobile screens" width="840" height="560" loading="lazy">
-<h3>IHC Mobile</h3><p>October 2018 to September 2019</p><p>Find the nearest health center and make doctor appointments within the IHC group.</p><p class="tech">Android, iOS. Kotlin, Swift</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/ihc-mobile.webp" alt="IHC Mobile screens" data-id-alt="Tampilan IHC Mobile" width="840" height="560" loading="lazy">
+<h3>IHC Mobile</h3><p><span lang="en">October 2018 to September 2019</span><span lang="id">Oktober 2018 sampai September 2019</span></p><p><span lang="en">Find the nearest health center and make doctor appointments within the IHC group.</span><span lang="id">Cari fasilitas kesehatan terdekat dan buat janji dengan dokter di grup IHC.</span></p><p class="tech">Android, iOS. Kotlin, Swift</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/medigo.webp" alt="Medigo screens" width="840" height="560" loading="lazy">
-<h3>Medigo</h3><p>March 2018 to September 2019</p><p>Electronic medical records, nearest health center search, and doctor appointments.</p><p class="tech">Android, iOS. Kotlin, Swift</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/medigo.webp" alt="Medigo screens" data-id-alt="Tampilan Medigo" width="840" height="560" loading="lazy">
+<h3>Medigo</h3><p><span lang="en">March 2018 to September 2019</span><span lang="id">Maret 2018 sampai September 2019</span></p><p><span lang="en">Electronic medical records, nearest health center search, and doctor appointments.</span><span lang="id">Rekam medis elektronik, pencarian fasilitas kesehatan terdekat, dan janji temu dokter.</span></p><p class="tech">Android, iOS. Kotlin, Swift</p>
 </article>
 </div>
 </section>
 <section class="co">
-<header><h2>Flipbox Studio</h2><p>Jakarta, 2016 to 2018</p></header>
+<header><h2>Flipbox Studio</h2><p><span lang="en">Jakarta, 2016 to 2018</span><span lang="id">Jakarta, 2016 sampai 2018</span></p></header>
 <div class="works">
-<article data-k="web">
-<img class="pic" src="/assets/portfolio/mitsubishi-cms.webp" alt="Mitsubishi CMS screens" width="840" height="560" loading="lazy">
-<h3>Mitsubishi CMS</h3><p>February to March 2018</p><p>A content management system for the Mitsubishi website.</p><p class="tech">Web. PHP</p>
+<article data-k="web" data-ai="none">
+<img class="pic" src="/assets/portfolio/mitsubishi-cms.webp" alt="Mitsubishi CMS screens" data-id-alt="Tampilan Mitsubishi CMS" width="840" height="560" loading="lazy">
+<h3>Mitsubishi CMS</h3><p><span lang="en">February to March 2018</span><span lang="id">Februari sampai Maret 2018</span></p><p><span lang="en">A content management system for the Mitsubishi website.</span><span lang="id">Sistem pengelolaan konten untuk situs Mitsubishi.</span></p><p class="tech">Web. PHP</p>
 </article>
-<article data-k="web">
-<img class="pic" src="/assets/portfolio/amplifia.webp" alt="Amplifia screens" width="840" height="560" loading="lazy">
-<h3>Amplifia</h3><p>January to March 2018</p><p>A platform for employees to build brand identity by sharing brand stories in their social networks.</p><p class="tech">Web. PHP</p>
+<article data-k="web" data-ai="none">
+<img class="pic" src="/assets/portfolio/amplifia.webp" alt="Amplifia screens" data-id-alt="Tampilan Amplifia" width="840" height="560" loading="lazy">
+<h3>Amplifia</h3><p><span lang="en">January to March 2018</span><span lang="id">Januari sampai Maret 2018</span></p><p><span lang="en">A platform for employees to build brand identity by sharing brand stories in their social networks.</span><span lang="id">Platform bagi karyawan untuk membangun identitas merek dengan membagikan cerita merek di jejaring sosial mereka.</span></p><p class="tech">Web. PHP</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/bawa-berkah.webp" alt="Bawa Berkah screens" width="840" height="560" loading="lazy">
-<h3>Bawa Berkah</h3><p>August 2017 to May 2018</p><p>Donate to and read about social campaigns from Dompet Dhuafa.</p><p class="tech">Android. Java</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/bawa-berkah.webp" alt="Bawa Berkah screens" data-id-alt="Tampilan Bawa Berkah" width="840" height="560" loading="lazy">
+<h3>Bawa Berkah</h3><p><span lang="en">August 2017 to May 2018</span><span lang="id">Agustus 2017 sampai Mei 2018</span></p><p><span lang="en">Donate to and read about social campaigns from Dompet Dhuafa.</span><span lang="id">Berdonasi dan membaca kampanye sosial dari Dompet Dhuafa.</span></p><p class="tech">Android. Java</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/trakindo.webp" alt="Trakindo Part Katalog screens" width="840" height="560" loading="lazy">
-<h3>Trakindo Part Katalog</h3><p>July to August 2017</p><p>A private parts catalog that supports Trakindo’s mobile sales apps.</p><p class="tech">Android. Java</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/trakindo.webp" alt="Trakindo Part Katalog screens" data-id-alt="Tampilan Trakindo Part Katalog" width="840" height="560" loading="lazy">
+<h3>Trakindo Part Katalog</h3><p><span lang="en">July to August 2017</span><span lang="id">Juli sampai Agustus 2017</span></p><p><span lang="en">A private parts catalog that supports Trakindo’s mobile sales apps.</span><span lang="id">Katalog suku cadang internal yang mendukung aplikasi penjualan mobile Trakindo.</span></p><p class="tech">Android. Java</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/my-good-homes.webp" alt="My Good Homes screens" width="840" height="560" loading="lazy">
-<h3>My Good Homes</h3><p>May to July 2017</p><p>A groceries app with a minimalist design.</p><p class="tech">iOS. Swift</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/my-good-homes.webp" alt="My Good Homes screens" data-id-alt="Tampilan My Good Homes" width="840" height="560" loading="lazy">
+<h3>My Good Homes</h3><p><span lang="en">May to July 2017</span><span lang="id">Mei sampai Juli 2017</span></p><p><span lang="en">A groceries app with a minimalist design.</span><span lang="id">Aplikasi belanja kebutuhan sehari-hari dengan desain minimalis.</span></p><p class="tech">iOS. Swift</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/antaran-port-keeper.webp" alt="Antaran Port Keeper screens" width="840" height="560" loading="lazy">
-<h3>Antaran Port Keeper</h3><p>April to August 2017</p><p>The Antaran app for port keepers.</p><p class="tech">Android. Java</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/antaran-port-keeper.webp" alt="Antaran Port Keeper screens" data-id-alt="Tampilan Antaran Port Keeper" width="840" height="560" loading="lazy">
+<h3>Antaran Port Keeper</h3><p><span lang="en">April to August 2017</span><span lang="id">April sampai Agustus 2017</span></p><p><span lang="en">The Antaran app for port keepers.</span><span lang="id">Aplikasi Antaran untuk penjaga pelabuhan.</span></p><p class="tech">Android. Java</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/antaran-mitra.webp" alt="Antaran Mitra screens" width="840" height="560" loading="lazy">
-<h3>Antaran Mitra</h3><p>February to August 2017</p><p>The Antaran app for partners, with a compact design.</p><p class="tech">Android. Java</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/antaran-mitra.webp" alt="Antaran Mitra screens" data-id-alt="Tampilan Antaran Mitra" width="840" height="560" loading="lazy">
+<h3>Antaran Mitra</h3><p><span lang="en">February to August 2017</span><span lang="id">Februari sampai Agustus 2017</span></p><p><span lang="en">The Antaran app for partners, with a compact design.</span><span lang="id">Aplikasi Antaran untuk mitra, dengan desain ringkas.</span></p><p class="tech">Android. Java</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/love-tki.webp" alt="Love TKI screens" width="840" height="560" loading="lazy">
-<h3>Love TKI</h3><p>February to August 2017</p><p>Connects Indonesian migrant workers around the world with news, tips, entertainment, and education.</p><p class="tech">Android. Java</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/love-tki.webp" alt="Love TKI screens" data-id-alt="Tampilan Love TKI" width="840" height="560" loading="lazy">
+<h3>Love TKI</h3><p><span lang="en">February to August 2017</span><span lang="id">Februari sampai Agustus 2017</span></p><p><span lang="en">Connects Indonesian migrant workers around the world with news, tips, entertainment, and education.</span><span lang="id">Menghubungkan pekerja migran Indonesia di seluruh dunia lewat berita, tips, hiburan, dan edukasi.</span></p><p class="tech">Android. Java</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/dianta-customer.webp" alt="Dianta Customer screens" width="840" height="560" loading="lazy">
-<h3>Dianta Customer</h3><p>January to February 2017</p><p>A customer app with detailed delivery tracking.</p><p class="tech">Android. Java</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/dianta-customer.webp" alt="Dianta Customer screens" data-id-alt="Tampilan Dianta Customer" width="840" height="560" loading="lazy">
+<h3>Dianta Customer</h3><p><span lang="en">January to February 2017</span><span lang="id">Januari sampai Februari 2017</span></p><p><span lang="en">A customer app with detailed delivery tracking.</span><span lang="id">Aplikasi pelanggan dengan pelacakan pengiriman yang detail.</span></p><p class="tech">Android. Java</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/antaran-courier.webp" alt="Antaran Courier screens" width="840" height="560" loading="lazy">
-<h3>Antaran Courier</h3><p>December 2016 to August 2017</p><p>A full-featured courier app with a compact design.</p><p class="tech">Android. Java</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/antaran-courier.webp" alt="Antaran Courier screens" data-id-alt="Tampilan Antaran Courier" width="840" height="560" loading="lazy">
+<h3>Antaran Courier</h3><p><span lang="en">December 2016 to August 2017</span><span lang="id">Desember 2016 sampai Agustus 2017</span></p><p><span lang="en">A full-featured courier app with a compact design.</span><span lang="id">Aplikasi kurir berfitur lengkap dengan desain ringkas.</span></p><p class="tech">Android. Java</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/dianta-courier.webp" alt="Dianta Courier screens" width="840" height="560" loading="lazy">
-<h3>Dianta Courier</h3><p>December 2016 to February 2017</p><p>A simple, detailed app that helps couriers work faster.</p><p class="tech">Android. Java</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/dianta-courier.webp" alt="Dianta Courier screens" data-id-alt="Tampilan Dianta Courier" width="840" height="560" loading="lazy">
+<h3>Dianta Courier</h3><p><span lang="en">December 2016 to February 2017</span><span lang="id">Desember 2016 sampai Februari 2017</span></p><p><span lang="en">A simple, detailed app that helps couriers work faster.</span><span lang="id">Aplikasi sederhana dan detail yang membantu kurir bekerja lebih cepat.</span></p><p class="tech">Android. Java</p>
 </article>
 </div>
 </section>
 <section class="co">
 <header><h2>Kayac Inc.</h2><p>Yokohama, 2016</p></header>
 <div class="works">
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/linear-speed-kuji.webp" alt="Linear Speed Kuji screens" width="840" height="560" loading="lazy">
-<h3>Linear Speed Kuji</h3><p>August 2016</p><p>A game for the health management project at the Yokohama Mitsui Building.</p><p class="tech">iOS. Swift</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/linear-speed-kuji.webp" alt="Linear Speed Kuji screens" data-id-alt="Tampilan Linear Speed Kuji" width="840" height="560" loading="lazy">
+<h3>Linear Speed Kuji</h3><p><span lang="en">August 2016</span><span lang="id">Agustus 2016</span></p><p><span lang="en">A game for the health management project at the Yokohama Mitsui Building.</span><span lang="id">Game untuk project manajemen kesehatan di Yokohama Mitsui Building.</span></p><p class="tech">iOS. Swift</p>
 </article>
 </div>
 </section>
 <section class="co">
-<header><h2>Freelance and independent</h2><p>2018 to 2026</p></header>
+<header><h2><span lang="en">Freelance and independent</span><span lang="id">Freelance dan mandiri</span></h2><p><span lang="en">2018 to 2026</span><span lang="id">2018 sampai 2026</span></p></header>
 <div class="works">
-<article data-k="web">
-<img class="pic" src="/assets/portfolio/idebizniz.webp" alt="IdeBizniz screens" width="840" height="560" loading="lazy">
-<h3>IdeBizniz</h3><p>February 2025 to December 2026</p><p>An AI-powered web app that validates a business idea in less than 30 seconds.</p><p class="tech">Web. JavaScript, TypeScript</p>
+<article data-k="web" data-ai="assisted">
+<img class="pic" src="/assets/portfolio/idebizniz.webp" alt="IdeBizniz screens" data-id-alt="Tampilan IdeBizniz" width="840" height="560" loading="lazy">
+<h3>IdeBizniz</h3><p><span lang="en">February 2025 to December 2026</span><span lang="id">Februari 2025 sampai Desember 2026</span></p><p><span lang="en">An AI-powered web app that validates a business idea in less than 30 seconds.</span><span lang="id">Aplikasi web berbasis AI yang memvalidasi ide bisnis dalam waktu kurang dari 30 detik.</span></p><p class="tech">Web. JavaScript, TypeScript</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/situsta.webp" alt="Situsta screens" width="840" height="560" loading="lazy">
-<h3>Situsta</h3><p>December 2020 to December 2021</p><p>A monitoring app for keeping an eye on your own websites.</p><p class="tech">Android. Kotlin</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/situsta.webp" alt="Situsta screens" data-id-alt="Tampilan Situsta" width="840" height="560" loading="lazy">
+<h3>Situsta</h3><p><span lang="en">December 2020 to December 2021</span><span lang="id">Desember 2020 sampai Desember 2021</span></p><p><span lang="en">A monitoring app for keeping an eye on your own websites.</span><span lang="id">Aplikasi untuk memantau situs milikmu sendiri.</span></p><p class="tech">Android. Kotlin</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/capshion.webp" alt="Capshion screens" width="840" height="560" loading="lazy">
-<h3>Capshion</h3><p>September 2020 to June 2021</p><p>A fashion app for managing your style with tagged photos.</p><p class="tech">Android. Kotlin</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/capshion.webp" alt="Capshion screens" data-id-alt="Tampilan Capshion" width="840" height="560" loading="lazy">
+<h3>Capshion</h3><p><span lang="en">September 2020 to June 2021</span><span lang="id">September 2020 sampai Juni 2021</span></p><p><span lang="en">A fashion app for managing your style with tagged photos.</span><span lang="id">Aplikasi mode untuk mengelola gaya berpakaianmu lewat foto berpenanda.</span></p><p class="tech">Android. Kotlin</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/kapiler.webp" alt="Kapiler screens" width="840" height="560" loading="lazy">
-<h3>Kapiler</h3><p>December 2018 to June 2019</p><p>Connects orphanages with agents of change to build a network and improve welfare in Indonesian orphanages.</p><p class="tech">Android. Java</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/kapiler.webp" alt="Kapiler screens" data-id-alt="Tampilan Kapiler" width="840" height="560" loading="lazy">
+<h3>Kapiler</h3><p><span lang="en">December 2018 to June 2019</span><span lang="id">Desember 2018 sampai Juni 2019</span></p><p><span lang="en">Connects orphanages with agents of change to build a network and improve welfare in Indonesian orphanages.</span><span lang="id">Menghubungkan panti asuhan dengan agen perubahan untuk membangun jaringan dan meningkatkan kesejahteraan panti asuhan di Indonesia.</span></p><p class="tech">Android. Java</p>
 </article>
-<article data-k="mobile">
-<img class="pic" src="/assets/portfolio/amanbos.webp" alt="Amanbos screens" width="840" height="560" loading="lazy">
-<h3>Amanbos</h3><p>January to August 2018</p><p>An app for ordering a bodyguard or security officer.</p><p class="tech">iOS. Swift</p>
+<article data-k="mobile" data-ai="none">
+<img class="pic" src="/assets/portfolio/amanbos.webp" alt="Amanbos screens" data-id-alt="Tampilan Amanbos" width="840" height="560" loading="lazy">
+<h3>Amanbos</h3><p><span lang="en">January to August 2018</span><span lang="id">Januari sampai Agustus 2018</span></p><p><span lang="en">An app for ordering a bodyguard or security officer.</span><span lang="id">Aplikasi untuk memesan pengawal atau petugas keamanan.</span></p><p class="tech">iOS. Swift</p>
 </article>
 </div>
 </section>
 </div>
 </main>
-<footer class="dark"><div class="foot wrap"><span>Betalogika</span><a href="mailto:betalogika@gmail.com">betalogika@gmail.com</a><a href="https://trakteer.id/betalogika/tip">Tip on Trakteer</a><a href="/privacy-policy/">Privacy policies</a></div></footer>
+<footer class="dark"><div class="foot wrap"><p><span lang="en">Some projects on this site were made with the help of AI. Details are listed on each project.</span><span lang="id">Sebagian project di situs ini dibuat dengan bantuan AI. Keterangannya tercantum di masing-masing project.</span> <a href="/disclaimer/"><span lang="en">Read the disclaimer</span><span lang="id">Baca disclaimer</span></a></p><span>Betalogika</span><a href="mailto:betalogika@gmail.com">betalogika@gmail.com</a><a href="https://trakteer.id/betalogika/tip"><span lang="en">Tip on Trakteer</span><span lang="id">Sawer di Trakteer</span></a><a href="/privacy-policy/"><span lang="en">Privacy policies</span><span lang="id">Kebijakan privasi</span></a></div></footer>
+<script src="/assets/site.js"></script>
 <script>
 {
   const bs = document.querySelectorAll('[data-f]');
