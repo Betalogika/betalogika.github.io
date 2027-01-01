@@ -1,32 +1,41 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dukung Betalogika</title>
-<meta name="description" content="Dukung game dan aplikasi Betalogika dengan sawer lewat Trakteer, atau kirim pertanyaan lewat email.">
-<meta property="og:title" content="Dukung Betalogika">
-<meta property="og:description" content="Dukung game dan aplikasi Betalogika dengan sawer lewat Trakteer, atau kirim pertanyaan lewat email.">
+<title data-id="Dukung Betalogika">Support Betalogika</title>
+<meta name="description" content="Support Betalogika’s games and apps with a tip on Trakteer, or send your questions by email.">
+<meta property="og:title" content="Support Betalogika">
+<meta property="og:description" content="Support Betalogika’s games and apps with a tip on Trakteer, or send your questions by email.">
 <meta property="og:image" content="https://betalogika.github.io/assets/og.png">
 <meta property="og:url" content="https://betalogika.github.io/support/">
 <link rel="canonical" href="https://betalogika.github.io/support/">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
+<script>
+// Bahasa: ?lang=id di alamat, lalu pilihan terakhir, lalu Inggris
+{
+  let l = new URLSearchParams(location.search).get('lang');
+  try { l = l || localStorage.getItem('lang') } catch {}
+  if (l === 'id') document.documentElement.lang = 'id';
+}
+</script>
 </head>
 <body>
-<nav class="nav wrap" aria-label="Utama"><a class="home" href="/"><img src="/assets/logo.svg" alt="Betalogika" width="44" height="44"><span aria-hidden="true">Betalogika</span></a><a href="/#project">Project</a><a href="/portofolio/">Portofolio</a><a href="/cv/">CV</a><a href="/privacy-policy/">Privasi</a><a href="/support/" aria-current=page>Support</a></nav>
+<header class="nav wrap"><a class="home" href="/"><img src="/assets/logo.svg" alt="Betalogika" width="44" height="44"><span aria-hidden="true">Betalogika</span></a><nav class="links" aria-label="Main"><a href="/#project"><span lang="en">Projects</span><span lang="id">Project</span></a><a href="/portofolio/"><span lang="en">Portfolio</span><span lang="id">Portofolio</span></a><a href="/cv/">CV</a><a href="/privacy-policy/"><span lang="en">Privacy</span><span lang="id">Privasi</span></a><a href="/support/" aria-current=page>Support</a></nav><div class="lang" role="group" aria-label="Language / Bahasa"><button data-lang="en" aria-pressed="true" aria-label="English">EN</button><button data-lang="id" aria-pressed="false" aria-label="Bahasa Indonesia">ID</button></div></header>
 <main>
 <section class="aina"><div class="band wrap top">
-<div><h1>Dukung Betalogika</h1>
-<p>Suka dengan game atau aplikasi Betalogika? Kamu bisa sawer lewat Trakteer untuk mendukung pengembangannya.</p>
-<div class="acts"><a class="btn solid" href="https://trakteer.id/betalogika/tip">Sawer di Trakteer</a></div></div>
-<img src="/assets/games/aina.webp" alt="Aina berlari di dunia mimpi" width="1440" height="900" style="image-rendering:pixelated">
+<div><h1><span lang="en">Support Betalogika</span><span lang="id">Dukung Betalogika</span></h1>
+<p><span lang="en">Enjoying Betalogika’s games or apps? You can leave a tip on Trakteer to support their development.</span><span lang="id">Suka dengan game atau aplikasi Betalogika? Kamu bisa sawer lewat Trakteer untuk mendukung pengembangannya.</span></p>
+<div class="acts"><a class="btn solid" href="https://trakteer.id/betalogika/tip"><span lang="en">Tip on Trakteer</span><span lang="id">Sawer di Trakteer</span></a></div></div>
+<img src="/assets/games/aina.webp" alt="Aina running through a dream world" data-id-alt="Aina berlari di dunia mimpi" width="1440" height="900" style="image-rendering:pixelated">
 </div></section>
 <section class="band wrap">
-<h2>Butuh bantuan?</h2>
-<p>Kirim pertanyaan, laporan masalah, atau saran ke <a href="mailto:betalogika@gmail.com">betalogika@gmail.com</a>. Sebutkan nama game atau aplikasinya dan jenis HP yang kamu pakai.</p>
+<h2><span lang="en">Need help?</span><span lang="id">Butuh bantuan?</span></h2>
+<p><span lang="en">Send questions, bug reports, or suggestions to <a href="mailto:betalogika@gmail.com">betalogika@gmail.com</a>. Please include the name of the game or app and the phone you use.</span><span lang="id">Kirim pertanyaan, laporan masalah, atau saran ke <a href="mailto:betalogika@gmail.com">betalogika@gmail.com</a>. Sebutkan nama game atau aplikasinya dan jenis HP yang kamu pakai.</span></p>
 </section>
 </main>
-<footer class="dark"><div class="foot wrap"><span>Betalogika</span><a href="mailto:betalogika@gmail.com">betalogika@gmail.com</a><a href="https://trakteer.id/betalogika/tip">Sawer di Trakteer</a><a href="/privacy-policy/">Kebijakan privasi</a></div></footer>
+<footer class="dark"><div class="foot wrap"><p><span lang="en">Some projects on this site were made with the help of AI. Details are listed on each project.</span><span lang="id">Sebagian project di situs ini dibuat dengan bantuan AI. Keterangannya tercantum di masing-masing project.</span> <a href="/disclaimer/"><span lang="en">Read the disclaimer</span><span lang="id">Baca disclaimer</span></a></p><span>Betalogika</span><a href="mailto:betalogika@gmail.com">betalogika@gmail.com</a><a href="https://trakteer.id/betalogika/tip"><span lang="en">Tip on Trakteer</span><span lang="id">Sawer di Trakteer</span></a><a href="/privacy-policy/"><span lang="en">Privacy policies</span><span lang="id">Kebijakan privasi</span></a></div></footer>
+<script src="/assets/site.js"></script>
 </body>
 </html>
