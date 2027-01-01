@@ -173,3 +173,7 @@ AI Services yang disediakan buat tenaga kesehatan khususnya dokter.
 Waktu: Januari 2026 - April 2026
 Status: Stopped
 ```
+
+## Setelah mengubah `site.css` atau `site.js`
+
+Ganti angka `?v=` pada `/assets/site.css?v=…` dan `/assets/site.js?v=…` di semua halaman. Tanpa itu, browser pengunjung lama bisa memakai file lama dari cache dan tampilan jadi berantakan.
