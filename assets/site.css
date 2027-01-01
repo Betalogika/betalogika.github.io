@@ -52,8 +52,8 @@ html[lang=en] [lang=id],html[lang=id] [lang=en]{display:none}
 
 /* Beranda */
 #intro{display:block;width:100%;height:min(46vh,48vw,460px)}
-.lead{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:12px 48px;padding-block:12px 48px}
-.lead p{margin:0;font-size:20px}
+.lead{text-align:center;padding-block:12px 48px}
+.lead p{margin:12px auto 0;font-size:20px}.lead .acts{justify-content:center}
 .game{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:stretch}
 .game picture{display:block;position:relative}.game .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
 .game .txt{padding:clamp(28px,4vw,64px) max(20px,4vw)}
