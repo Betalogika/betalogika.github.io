@@ -53,6 +53,12 @@ Game lari di dunia mimpi sambil belajar berhitung, suku kata, dan huruf hijaiyah
 
 ---
 
+## Aina: Dream Matching
+
+Game puzzle berisi empat permainan: susun tiga, cari perbedaan, jigsaw, dan cari pasangan. [Kebijakan privasi](https://betalogika.github.io/privacy-policy/aina-dream-matching/)
+
+---
+
 ## The Circuit: Distrik X
 
 Game puzzle sirkuit dan cerita tentang listrik satu distrik. [Kebijakan privasi](https://betalogika.github.io/privacy-policy/the-circuit-distrik-x/)
