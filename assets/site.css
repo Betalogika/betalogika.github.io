@@ -61,7 +61,8 @@ html[lang=en] [lang=id],html[lang=id] [lang=en]{display:none}
 .game .shot{margin-top:24px;width:min(100%,360px);image-rendering:pixelated}
 .state{font-weight:600}
 .aina{background:#33296b;color:#fff6e3;--b:#ffd34d;--t:#241a3a}
-.circuit .art{object-position:top}
+.matching{background:#c9ecff;color:#241a3a;--b:#5a3fb0;--t:#fff}
+.matching .art,.circuit .art{object-position:top}
 .circuit{background:#2e1a3f;color:#fff3d9;--b:#ffd257;--t:#2e1a3f}
 .app{display:grid;grid-template-columns:240px minmax(0,1fr) 230px;gap:20px 36px;border-top:2px solid;padding-block:26px;align-items:start}
 .app:last-child{border-bottom:2px solid}
